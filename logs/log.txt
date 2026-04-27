@@ -1,0 +1,155 @@
+[16:37:49] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[16:38:31] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[16:38:34] ERROR — Unhandled API Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+
+[16:38:34] ERROR — Unhandled API Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+
+[16:51:11] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[16:58:43] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:11:49] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:14:52] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:17:58] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:32:05] ERROR — Fatal scan coordinator error: name 'itertools' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\server\app.py", line 543, in _main_async
+    mgr.engine = AsyncChecker(
+                 ~~~~~~~~~~~~^
+        proxies=proxies,
+        ^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        auto_claim=cfg.get("auto_claim", False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\checker\engine.py", line 268, in __init__
+    self._token_cycle = itertools.cycle(self.claim_tokens) if self.claim_tokens else None
+                        ^^^^^^^^^
+NameError: name 'itertools' is not defined. Did you forget to import 'itertools'?
+[17:35:48] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:42:24] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:44:24] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:46:28] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:49:01] ERROR — Fatal scan coordinator error: name 'itertools' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\server\app.py", line 543, in _main_async
+    mgr.engine = AsyncChecker(
+                 ~~~~~~~~~~~~^
+        proxies=proxies,
+        ^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        auto_claim=cfg.get("auto_claim", False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\checker\engine.py", line 268, in __init__
+    self._token_cycle = itertools.cycle(self.claim_tokens) if self.claim_tokens else None
+                        ^^^^^^^^^
+NameError: name 'itertools' is not defined. Did you forget to import 'itertools'?
+[17:49:12] ERROR — Fatal scan coordinator error: name 'itertools' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\server\app.py", line 543, in _main_async
+    mgr.engine = AsyncChecker(
+                 ~~~~~~~~~~~~^
+        proxies=proxies,
+        ^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        auto_claim=cfg.get("auto_claim", False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\checker\engine.py", line 268, in __init__
+    self._token_cycle = itertools.cycle(self.claim_tokens) if self.claim_tokens else None
+                        ^^^^^^^^^
+NameError: name 'itertools' is not defined. Did you forget to import 'itertools'?
+[17:49:44] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:49:56] ERROR — Fatal scan coordinator error: name 'itertools' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\server\app.py", line 543, in _main_async
+    mgr.engine = AsyncChecker(
+                 ~~~~~~~~~~~~^
+        proxies=proxies,
+        ^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        auto_claim=cfg.get("auto_claim", False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\checker\engine.py", line 268, in __init__
+    self._token_cycle = itertools.cycle(self.claim_tokens) if self.claim_tokens else None
+                        ^^^^^^^^^
+NameError: name 'itertools' is not defined. Did you forget to import 'itertools'?
+[17:50:02] ERROR — Fatal scan coordinator error: name 'itertools' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\server\app.py", line 543, in _main_async
+    mgr.engine = AsyncChecker(
+                 ~~~~~~~~~~~~^
+        proxies=proxies,
+        ^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        auto_claim=cfg.get("auto_claim", False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Celal\OneDrive\Documents\GitHub\DiscordUsernameChecker\src\checker\engine.py", line 268, in __init__
+    self._token_cycle = itertools.cycle(self.claim_tokens) if self.claim_tokens else None
+                        ^^^^^^^^^
+NameError: name 'itertools' is not defined. Did you forget to import 'itertools'?
+[17:52:33] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[18:33:32] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[18:41:18] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[18:42:08] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[18:42:17] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[18:47:33] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[18:51:31] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[19:11:49] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[03:22:45] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[12:32:42] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[15:08:22] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[17:46:24] INFO — CloudChecker API starting on http://0.0.0.0:5000
+[17:46:36] ERROR — Unhandled API Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Celal\AppData\Local\Programs\Python\Python314\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+
+[09:40:49] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[14:21:34] INFO — CloudChecker API starting on http://127.0.0.1:5000
+[22:34:52] INFO — CloudChecker API starting on http://127.0.0.1:5000
