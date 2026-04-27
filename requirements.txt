@@ -1,0 +1,8 @@
+flask
+customtkinter
+requests
+aiohttp
+flask-cors
+plyer
+python-dotenv
+flet
